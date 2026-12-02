@@ -3,11 +3,14 @@
 - * -> glob (brings all)
 - `#[cfg(xyz...)]` -> conditional compilation attribute
 
-## Create a module:
+### Create a module:
+```rust
 mod module_name {
     ....
 }
+```
 
+### Some points:
 - `assert!` -> check if result is true
 - `#[should_panic]` -> this attribute make the test to behave reverse (eg, if it fails normally -> it will pass and vice versa). This may have imp. use cases, like if error handling is not working correctly, in that case we can use this to check that.
 
